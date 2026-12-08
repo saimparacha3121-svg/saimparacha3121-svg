@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#030712"/>
+      <stop offset="50%" stop-color="#081126"/>
+      <stop offset="100%" stop-color="#040814"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="goldPill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDE68A"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="cyanRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#FB7185"/>
+    </linearGradient>
+    <radialGradient id="glowL" cx="20%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowR" cx="84%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#030712" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glowL)"/>
+  <rect width="1200" height="340" rx="22" fill="url(#glowR)"/>
+  <rect x="1.5" y="1.5" width="1197" height="337" rx="20.5" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- Top Gold NUST Pill -->
+  <rect x="56" y="42" width="124" height="28" rx="14" fill="url(#goldPill)"/>
+  <text x="118" y="60" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="12" font-weight="800" fill="#030712" text-anchor="middle" letter-spacing="1.2">NUST · BS AI</text>
+  <text x="194" y="60" font-family="Consolas, monospace" font-size="12" font-weight="600" fill="#94A3B8" letter-spacing="1.6">NATIONAL UNIVERSITY OF SCIENCES &amp; TECHNOLOGY · NBC QUETTA</text>
+
+  <!-- Main Name -->
+  <text x="54" y="142" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="64" font-weight="900" fill="url(#titleGrad)" letter-spacing="-1.5">SAIM PARACHA.</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="184" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" font-weight="600" fill="#E2E8F0">
+    AI &amp; SQL Systems Architect · <tspan fill="#38BDF8">#1 Certified n8n &amp; Zapier Engineer</tspan> · <tspan fill="#FBBF24">Master Designer @ ARP</tspan>
+  </text>
+
+  <!-- Stack Pills -->
+  <g transform="translate(56, 214)" font-family="Consolas, monospace" font-size="12.5" font-weight="700">
+    <rect x="0" y="0" width="136" height="32" rx="8" fill="#0B1329" stroke="#38BDF8" stroke-opacity="0.5"/>
+    <text x="68" y="20" fill="#38BDF8" text-anchor="middle">SQL · MySQL · PG</text>
+
+    <rect x="148" y="0" width="234" height="32" rx="8" fill="#0B1329" stroke="#818CF8" stroke-opacity="0.5"/>
+    <text x="265" y="20" fill="#C7D2FE" text-anchor="middle">Python · C++ · Java · C# · C</text>
+
+    <rect x="394" y="0" width="184" height="32" rx="8" fill="#0B1329" stroke="#FB7185" stroke-opacity="0.5"/>
+    <text x="486" y="20" fill="#FDA4AF" text-anchor="middle">n8n · Zapier · 98/100</text>
+
+    <rect x="590" y="0" width="196" height="32" rx="8" fill="#0B1329" stroke="#FBBF24" stroke-opacity="0.5"/>
+    <text x="688" y="20" fill="#FDE68A" text-anchor="middle">All Adobe CC &amp; CorelDRAW</text>
+  </g>
+
+  <!-- Bottom Telemetry Bar -->
+  <circle cx="64" cy="285" r="4.5" fill="#34D399"/>
+  <text x="78" y="289" font-family="Consolas, monospace" font-size="12.5" fill="#94A3B8" letter-spacing="1.2">PORTFOLIO LIVE: SAIMPARACHA3121-SVG.GITHUB.IO/PORTFOLIO  |  3+ YRS @ ARP  |  QUETTA, PK</text>
+
+  <!-- Right Ultron 3D Neural Matrix Emblem -->
+  <g transform="translate(1020, 170)">
+    <circle r="118" fill="none" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 6"/>
+    <ellipse rx="112" ry="44" transform="rotate(-26)" fill="none" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.85"/>
+    <ellipse rx="116" ry="42" transform="rotate(34)" fill="none" stroke="#FBBF24" stroke-width="1.6" stroke-opacity="0.75"/>
+    <ellipse rx="96" ry="34" transform="rotate(82)" fill="none" stroke="#FB7185" stroke-width="1.4" stroke-opacity="0.65"/>
+    <polygon points="0,-68 59,-34 59,34 0,68 -59,34 -59,-34" fill="#0B1329" fill-opacity="0.55" stroke="url(#cyanRing)" stroke-width="1.8"/>
+    <polygon points="0,-46 40,-23 40,23 0,46 -40,23 -40,-23" fill="none" stroke="#38BDF8" stroke-width="1.3" stroke-opacity="0.7"/>
+    <line x1="0" y1="-68" x2="0" y2="68" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <line x1="-59" y1="-34" x2="59" y2="34" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <line x1="-59" y1="34" x2="59" y2="-34" stroke="#38BDF8" stroke-opacity="0.35"/>
+    <circle r="20" fill="#FB7185" fill-opacity="0.22" stroke="#FB7185" stroke-width="1.8"/>
+    <circle r="8" fill="#FEF08A"/>
+    <circle cx="96" cy="-42" r="4" fill="#38BDF8"/>
+    <circle cx="-92" cy="44" r="4" fill="#FBBF24"/>
+    <circle cx="14" cy="-94" r="3.5" fill="#FB7185"/>
+  </g>
+</svg>
